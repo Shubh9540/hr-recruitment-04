@@ -1,0 +1,391 @@
+{
+  "common": {
+    "theme": {
+      "fontFamily": "Plus Jakarta Sans",
+      "displayFontFamily": "Plus Jakarta Sans"
+    },
+    "Footer": {
+      "logo": "/main logo/footer logo.webp",
+      "logoAlt": "Workelix HR Consultancy",
+      "description": "People-focused HR solutions to help your business grow, engage, and succeed.",
+      "quickLinksTitle": "Quick Links",
+      "quickLinks": [
+        {
+          "id": "fl-home",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "id": "fl-why",
+          "label": "Why Choose Us",
+          "href": "/#why-choose-us"
+        },
+        {
+          "id": "fl-about",
+          "label": "About Us",
+          "href": "/#about"
+        },
+        {
+          "id": "fl-testimonials",
+          "label": "Testimonials",
+          "href": "/#testimonials"
+        },
+        {
+          "id": "fl-services",
+          "label": "Our Services",
+          "href": "/#services"
+        },
+        {
+          "id": "fl-faqs",
+          "label": "FAQs",
+          "href": "/#faqs"
+        }
+      ],
+      "contactInfoTitle": "Contact Us",
+      "phone": "+1 00000 00000",
+      "phoneHref": "tel:+10000000000",
+      "email": "info@xyz.com",
+      "emailHref": "mailto:info@xyz.com",
+      "address": "123 Main St, New York, NY, USA",
+      "copyright": "© 2026 Workelix HR Consultancy. All Rights Reserved.",
+      "poweredByPrefix": "Powered By",
+      "poweredByLabel": "Lestow",
+      "poweredByHref": "https://lestow.com/"
+    }
+  },
+  "categories": {
+    "HrRecruitment": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "HrRecruitmentHeader2": {
+              "logo": "/main logo/header logo.webp",
+              "logoAlt": "Workelix HR Consultancy",
+              "navLinks": [
+                {
+                  "id": "nav-home",
+                  "label": "Home",
+                  "href": "/"
+                },
+                {
+                  "id": "nav-about",
+                  "label": "About Us",
+                  "href": "/#about"
+                },
+                {
+                  "id": "nav-services",
+                  "label": "Our Services",
+                  "href": "/#services"
+                },
+                {
+                  "id": "nav-why",
+                  "label": "Why Choose Us",
+                  "href": "/#why-choose-us"
+                },
+                {
+                  "id": "nav-testimonials",
+                  "label": "Testimonials",
+                  "href": "/#testimonials"
+                },
+                {
+                  "id": "nav-faqs",
+                  "label": "FAQs",
+                  "href": "/#faqs"
+                }
+              ],
+              "ctaLabel": "Contact Us",
+              "ctaHref": "/#contact",
+              "mobileMenuLabel": "Open menu",
+              "closeMenuLabel": "Close menu"
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "HrRecruitmentHero2": {
+              "eyebrow": "HR CONSULTANCY",
+              "titleLine1": "People Solutions for",
+              "titleLine2": "Business Growth",
+              "description": "End-to-end HR consultancy to attract, develop and retain the right talent for your business.",
+              "image": "/hero/workelix-hero-team.webp",
+              "imageAlt": "HR consultants and business professionals collaborating in a bright modern office"
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "HrRecruitmentAboutUs2": {
+              "eyebrow": "ABOUT US",
+              "titleLine1": "Your Strategic",
+              "titleLine2": "HR Partner for",
+              "titleLine3": "People & Performance",
+              "description": "We are a results-driven HR consultancy, helping businesses build, manage and grow high-performing teams through tailored people solutions.",
+              "leftImage": "/about/workelix-about-team.webp",
+              "leftImageAlt": "HR specialists reviewing recruitment strategy together on a laptop",
+              "rightImage": "/about/workelix-about-consultation.webp",
+              "rightImageAlt": "HR consultant discussing talent solutions with a client in an office"
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "HrRecruitmentWhyChooseUs2": {
+              "eyebrow": "WHY CHOOSE US",
+              "titleLine1": "The Right Partner",
+              "titleLine2": "for Your People &",
+              "titleLine3": "Performance",
+              "description": "We go beyond traditional HR support, delivering people solutions that drive growth, engagement, and long-term success.",
+              "items": [
+                {
+                  "id": "wcu-experts",
+                  "icon": "users",
+                  "title": "Experienced HR Experts",
+                  "description": "A team of seasoned professionals with industry-wide expertise."
+                },
+                {
+                  "id": "wcu-tailored",
+                  "icon": "target",
+                  "title": "Tailored Solutions",
+                  "description": "Customized HR strategies to match your business goals."
+                },
+                {
+                  "id": "wcu-results",
+                  "icon": "chart",
+                  "title": "Results-Driven Approach",
+                  "description": "People solutions that deliver measurable business impact."
+                },
+                {
+                  "id": "wcu-partnership",
+                  "icon": "handshake",
+                  "title": "Long-Term Partnership",
+                  "description": "A committed partner in your ongoing growth and success."
+                }
+              ],
+              "image": "/why-choose-us/workelix-why-choose-us.webp",
+              "imageAlt": "Workelix HR team collaborating with a client over workforce strategy"
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "HrRecruitmentServices2": {
+              "eyebrow": "Our Services",
+              "titleLine1": "Comprehensive HR Solutions",
+              "titleLine2Prefix": "For",
+              "titleLine2Accent": "Your Business",
+              "image": "/services/workelix-hr-solutions.webp",
+              "imageAlt": "Workelix HR consultants collaborating over a laptop",
+              "items": [
+                {
+                  "id": "srv-strategy",
+                  "number": "01",
+                  "title": "HR Strategy & Advisory",
+                  "description": "Build a strong people foundation with customized HR strategies aligned to your business goals.",
+                  "bullets": [
+                    "HR policy & process development",
+                    "Workforce planning",
+                    "Organizational design"
+                  ]
+                },
+                {
+                  "id": "srv-talent",
+                  "number": "02",
+                  "title": "Talent Acquisition",
+                  "description": "Attract and hire the right talent through a structured and efficient recruitment process.",
+                  "bullets": [
+                    "End-to-end recruitment",
+                    "Talent sourcing & screening",
+                    "Interview coordination"
+                  ]
+                },
+                {
+                  "id": "srv-learning",
+                  "number": "03",
+                  "title": "Learning & Development",
+                  "description": "Enhance employee capabilities and build future-ready teams with focused training solutions.",
+                  "bullets": [
+                    "Training needs assessment",
+                    "Leadership & soft skills programs",
+                    "Performance-based learning"
+                  ]
+                },
+                {
+                  "id": "srv-performance",
+                  "number": "04",
+                  "title": "Performance Management",
+                  "description": "Drive productivity and growth with a transparent and results-oriented performance framework.",
+                  "bullets": [
+                    "KPI & goal setting",
+                    "Performance reviews",
+                    "Continuous feedback & improvement"
+                  ]
+                },
+                {
+                  "id": "srv-engagement",
+                  "number": "05",
+                  "title": "Employee Engagement",
+                  "description": "Create a positive work culture that boosts motivation, retention, and overall performance.",
+                  "bullets": [
+                    "Engagement strategy & programs",
+                    "Recognition & rewards",
+                    "Retention & culture building"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "HrRecruitmentTestimonials2": {
+              "eyebrow": "TESTIMONIALS",
+              "titlePart1": "What Our Clients Say",
+              "titlePart2": "About Our Services",
+              "description": "Trusted by businesses for our people-first approach, industry expertise, and results-driven HR solutions.",
+              "prevLabel": "Previous testimonial",
+              "nextLabel": "Next testimonial",
+              "items": [
+                {
+                  "id": "test-1",
+                  "name": "Rohit Mehra",
+                  "role": "Operations Head, Nexora",
+                  "quote": "Their HR expertise helped us build a stronger, more engaged team. The process was smooth, professional, and result-oriented.",
+                  "rating": 5,
+                  "avatar": "/testimonials/workelix-client-rohit.webp",
+                  "avatarAlt": "Rohit Mehra portrait"
+                },
+                {
+                  "id": "test-2",
+                  "name": "Ananya Kapoor",
+                  "role": "HR Manager, Veltis Group",
+                  "quote": "A reliable HR partner who truly understands our business needs. Their talent sourcing and selection process brought exceptional results.",
+                  "rating": 5,
+                  "avatar": "/testimonials/workelix-client-ananya.webp",
+                  "avatarAlt": "Ananya Kapoor portrait"
+                },
+                {
+                  "id": "test-3",
+                  "name": "Karan Sethi",
+                  "role": "CEO, Bravon Technologies",
+                  "quote": "From recruitment to employee development, their support has been outstanding. They are professional, responsive, and highly effective.",
+                  "rating": 5,
+                  "avatar": "/testimonials/workelix-client-karan.webp",
+                  "avatarAlt": "Karan Sethi portrait"
+                },
+                {
+                  "id": "test-4",
+                  "name": "Neha Sharma",
+                  "role": "Talent Director, Crevix Solutions",
+                  "quote": "Workelix transformed our hiring workflow and performance management framework. Their structured approach saved us weeks on critical leadership hires.",
+                  "rating": 5,
+                  "avatar": "/testimonials/workelix-client-neha.webp",
+                  "avatarAlt": "Neha Sharma portrait"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "HrRecruitmentFaq2": {
+              "eyebrow": "FAQS",
+              "titlePart1": "Frequently Asked",
+              "titlePart2": "Questions",
+              "description": "Find quick answers to common questions about our HR consultancy, recruitment process, and workforce solutions.",
+              "items": [
+                {
+                  "id": "faq-1",
+                  "question": "What HR and recruitment services does Workelix offer?",
+                  "answer": "We provide end-to-end HR solutions including HR Strategy & Advisory, Talent Acquisition, Learning & Development, Performance Management, and Employee Engagement tailored to your business goals."
+                },
+                {
+                  "id": "faq-2",
+                  "question": "How long does your talent acquisition process typically take?",
+                  "answer": "For most mid-level and specialist roles, we present shortlisted, pre-screened candidates within 7–10 business days, while executive or niche leadership searches are structured around your exact timeline."
+                },
+                {
+                  "id": "faq-3",
+                  "question": "Do you work with startups as well as established enterprises?",
+                  "answer": "Yes. Whether you are a fast-growing startup setting up foundational HR policies or an established enterprise scaling multi-department teams, we customize our engagement model to fit your stage and budget."
+                },
+                {
+                  "id": "faq-4",
+                  "question": "Can you help us build custom HR policies and performance frameworks?",
+                  "answer": "Absolutely. Our HR advisory team designs compliant employee handbooks, KPI & goal-setting frameworks, and structured appraisal systems aligned with your company culture."
+                },
+                {
+                  "id": "faq-5",
+                  "question": "How do we get started with Workelix HR Consultancy?",
+                  "answer": "Simply reach out through our contact form below or click Contact Us in the header. Our lead HR consultant will schedule a discovery call to understand your workforce goals and propose a tailored roadmap."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "HrRecruitmentContact2": {
+              "eyebrow": "CONTACT US",
+              "titlePart1": "Have Questions?",
+              "titlePart2": "Get in Touch!",
+              "image": "/contact/workelix-contact-team.webp",
+              "imageAlt": "Workelix HR consultants reviewing workforce plans on a tablet",
+              "namePlaceholder": "Your Name",
+              "phonePlaceholder": "Your Phone",
+              "emailPlaceholder": "Your Email",
+              "servicePlaceholder": "Select Service",
+              "serviceOptions": [
+                "HR Strategy & Advisory",
+                "Talent Acquisition",
+                "Learning & Development",
+                "Performance Management",
+                "Employee Engagement"
+              ],
+              "messagePlaceholder": "Your Message",
+              "submitLabel": "Get in Touch",
+              "consentPrefix": "I agree that my data is",
+              "consentLinkLabel": "collected.",
+              "successTitle": "Message Sent Successfully",
+              "successMessage": "Thank you for reaching out to Workelix HR Consultancy. Our team will connect with you shortly.",
+              "resetLabel": "Send Another Message"
+            }
+          }
+        }
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "components": [
+        {
+          "key": "Hero",
+          "component": "HrRecruitmentHero2"
+        },
+        {
+          "key": "AboutUs",
+          "component": "HrRecruitmentAboutUs2"
+        },
+        {
+          "key": "Services",
+          "component": "HrRecruitmentServices2"
+        },
+        {
+          "key": "WhyChooseUs",
+          "component": "HrRecruitmentWhyChooseUs2"
+        },
+        {
+          "key": "Testimonials",
+          "component": "HrRecruitmentTestimonials2"
+        },
+        {
+          "key": "Faq",
+          "component": "HrRecruitmentFaq2"
+        },
+        {
+          "key": "Contact",
+          "component": "HrRecruitmentContact2"
+        }
+      ]
+    }
+  }
+}
