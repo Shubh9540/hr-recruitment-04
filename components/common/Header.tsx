@@ -17,7 +17,10 @@ export function Header({ data }: HeaderProps) {
   );
 
   useEffect(() => {
-    const sectionLinks = data.navLinks.filter((l) => l.href.includes('#'));
+    const sectionHrefs = [
+      ...data.navLinks.map((l) => l.href),
+      data.ctaHref,
+    ].filter((href) => href.includes('#'));
 
     const updateActiveSection = () => {
       if (window.scrollY < 120) {
@@ -25,17 +28,17 @@ export function Header({ data }: HeaderProps) {
         return;
       }
 
-      const offset = 150;
+      const offset = 160;
       let currentHref = data.navLinks[0]?.href ?? '/';
 
-      for (const link of sectionLinks) {
-        const id = link.href.split('#')[1];
+      for (const href of sectionHrefs) {
+        const id = href.split('#')[1];
         if (!id) continue;
         const el = document.getElementById(id);
         if (!el) continue;
         const rect = el.getBoundingClientRect();
         if (rect.top <= offset && rect.bottom > offset) {
-          currentHref = link.href;
+          currentHref = href;
         }
       }
 
@@ -45,7 +48,9 @@ export function Header({ data }: HeaderProps) {
     updateActiveSection();
     window.addEventListener('scroll', updateActiveSection, { passive: true });
     return () => window.removeEventListener('scroll', updateActiveSection);
-  }, [data.navLinks]);
+  }, [data.navLinks, data.ctaHref]);
+
+  const isCtaActive = activeHref === data.ctaHref;
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-[var(--color-border)] bg-[var(--color-bg-main)] shadow-[0_2px_10px_rgba(27,34,36,0.04)]">
@@ -108,7 +113,11 @@ export function Header({ data }: HeaderProps) {
           <Link
             href={data.ctaHref}
             onClick={() => setActiveHref(data.ctaHref)}
-            className="inline-flex items-center gap-2 rounded-lg bg-[var(--color-primary)] hover:bg-[var(--color-primary-hover)] px-5 py-2.5 text-[14px] font-semibold text-white shadow-sm transition-colors shrink-0 whitespace-nowrap"
+            className={`inline-flex items-center gap-2 rounded-lg px-5 py-2.5 text-[14px] font-semibold text-white transition-all shrink-0 whitespace-nowrap ${
+              isCtaActive
+                ? 'bg-[var(--color-primary-dark)] ring-2 ring-[var(--color-primary)] ring-offset-2 shadow-md'
+                : 'bg-[var(--color-primary)] hover:bg-[var(--color-primary-hover)] shadow-sm'
+            }`}
           >
             <span>{data.ctaLabel}</span>
             <FiArrowRight size={15} className="shrink-0" />
@@ -159,7 +168,11 @@ export function Header({ data }: HeaderProps) {
                 setActiveHref(data.ctaHref);
                 setMobileOpen(false);
               }}
-              className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[var(--color-primary)] hover:bg-[var(--color-primary-hover)] px-6 py-3 text-base font-semibold text-white shadow-sm transition-colors"
+              className={`inline-flex w-full items-center justify-center gap-2 rounded-lg px-6 py-3 text-base font-semibold text-white transition-all ${
+                isCtaActive
+                  ? 'bg-[var(--color-primary-dark)] ring-2 ring-[var(--color-primary)] ring-offset-2 shadow-md'
+                  : 'bg-[var(--color-primary)] hover:bg-[var(--color-primary-hover)] shadow-sm'
+              }`}
             >
               <span>{data.ctaLabel}</span>
               <FiArrowRight size={16} className="shrink-0" />

@@ -25,7 +25,7 @@ export function AboutUs({ data }: AboutUsProps) {
               </p>
             </div>
 
-            <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-extrabold leading-[1.15] tracking-tight mb-5">
+            <h2 className="flex flex-col gap-1.5 sm:gap-2 text-3xl sm:text-4xl lg:text-[42px] font-extrabold leading-tight tracking-tight mb-5">
               <span className="block text-[var(--color-heading)]">
                 {data.titleLine1}
               </span>
